@@ -35,7 +35,7 @@ app.delete('/items/:id', (req: Request, res: Response) => {
     return res.status(404).json({ message: 'Item not found' });
   }
 
-  res.json({ message: 'Deleted successfully', id });
+  res.json({ message: 'Deleted successfully bro', id });
 });
 
 
